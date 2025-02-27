@@ -45,3 +45,7 @@ Please enter the formula.
    `
 70 ^ 3
    `
+
+4. History
+
+   25w09a - A calculation system with 6 operations was added.
