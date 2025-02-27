@@ -5,6 +5,8 @@ The STB Calculator is a sub-tool currently built into the Siprca Tool Box.
    It supports addition (+), subtraction (-), multiplication (*), division (/), power (^), square root (#).
 
    It supports equations whose result is less than or equal to 9223372036854775807 and greater than or equal to -9223372036854775808.
+   
+   _**WE DON'T SUPPORTS ANY FLOAT NUMBER!(Maybe it will be supported in 25w09b or 25w10a)**_
 
 2. Usage
 
