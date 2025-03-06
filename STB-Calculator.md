@@ -24,7 +24,7 @@ Please enter the formula.
 
    Of course, spaces can be ignored (note: without the “<” and “>”).
 
-   We'll make a special note that if you're using powers, operand a is the base and operand b is the exponent.
+   We'll make a special note that if you're using powers, operand a is the base and operand b can be any numbers.
 
    If you are using square roots, you don't need operand b. Operand a refers to the number being processed.
 
@@ -39,7 +39,7 @@ Please enter the formula.
    Calculate the square root of 64:
 
    `
-64#
+64#<any numbers>
    `
 
    Calculate the 3rd power of 70:
