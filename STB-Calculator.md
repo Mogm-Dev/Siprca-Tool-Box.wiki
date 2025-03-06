@@ -6,7 +6,7 @@ The STB Calculator is a sub-tool currently built into the Siprca Tool Box.
 
    It supports equations whose result is less than or equal to 9223372036854775807 and greater than or equal to -9223372036854775808.
    
-   _**WE DON'T SUPPORTS ANY FLOAT NUMBER!(Maybe it will be supported in 25w09b or 25w10a)**_
+   _**WE DON'T SUPPORTS ANY FLOAT NUMBER!(Maybe it will be supported in 25w10b or 25w11a)**_
 
 2. Usage
 
@@ -50,4 +50,4 @@ Please enter the formula.
 
 4. History
 
-   25w09a - A calculation system with 6 operations was added.
+   25w10a - A calculation system with 6 operations was added.
