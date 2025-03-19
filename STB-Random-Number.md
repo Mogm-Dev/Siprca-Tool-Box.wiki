@@ -10,24 +10,10 @@ The STB random number is a sub-tool currently built into the Siprca Tool Box.
 
    You can follow the instructions to enter: 
 
-   *
+   `
    2, <maximum value>, <minimum value> in order.
-   *
+   `
 
-Examples
-
-Calculate 100 plus 57:
-
-100 + 57
-
-Calculate the square root of 64:
-
-64#<any numbers>
-
-Calculate the 3rd power of 70:
-
-70 ^ 3
-
-1. History
+3. History
 
    25w12a - A random number system was added.
