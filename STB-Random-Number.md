@@ -5,8 +5,6 @@ The STB random number is a sub-tool currently built into the Siprca Tool Box.
    We support random numbers in the range -2147483647 ~ -2147483648 (maximum and minimum values are customized).
 
 2. Usage
-***
-
 
    You can follow the instructions to enter: 
 
